@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [Suite]" guice-stage="DEVELOPMENT">
+  <test thread-count="5" name="Test(failed)">
+    <classes>
+      <class name="com.manoj.fintech.tests.NavigationTest">
+        <methods>
+          <include name="openNewAccount"/>
+          <include name="transferFunds"/>
+          <include name="requestLoan"/>
+          <include name="billPay"/>
+          <include name="findTransactions"/>
+          <include name="tearDown"/>
+          <include name="accountsOverview"/>
+          <include name="setup"/>
+          <include name="updateContactInfo"/>
+        </methods>
+      </class> <!-- com.manoj.fintech.tests.NavigationTest -->
+      <class name="com.manoj.fintech.tests.LoanRequestTest">
+        <methods>
+          <include name="testLoanRequest" invocation-numbers="0 1 2 3 4 5"/>
+          <include name="tearDown"/>
+          <include name="setup"/>
+        </methods>
+      </class> <!-- com.manoj.fintech.tests.LoanRequestTest -->
+      <class name="com.manoj.fintech.tests.AccountTest">
+        <methods>
+          <include name="testTransactionColumns"/>
+          <include name="testTransactionHistory"/>
+          <include name="tearDown"/>
+          <include name="setup"/>
+        </methods>
+      </class> <!-- com.manoj.fintech.tests.AccountTest -->
+      <class name="com.manoj.fintech.tests.UIElementsTest">
+        <methods>
+          <include name="tearDown"/>
+          <include name="sidebarMenuVisible"/>
+          <include name="setup"/>
+        </methods>
+      </class> <!-- com.manoj.fintech.tests.UIElementsTest -->
+      <class name="com.manoj.fintech.tests.FundsTransferTest">
+        <methods>
+          <include name="testFundsTransfer" invocation-numbers="0 1 2 3 4 5"/>
+          <include name="tearDown"/>
+          <include name="setup"/>
+        </methods>
+      </class> <!-- com.manoj.fintech.tests.FundsTransferTest -->
+      <class name="com.manoj.fintech.tests.LoginTest">
+        <methods>
+          <include name="setup"/>
+          <include name="testLogin"/>
+          <include name="tearDown"/>
+          <include name="setupClass"/>
+        </methods>
+      </class> <!-- com.manoj.fintech.tests.LoginTest -->
+      <class name="com.manoj.fintech.tests.CustomerSupportTest">
+        <methods>
+          <include name="testSupportForm"/>
+          <include name="tearDown"/>
+          <include name="setup"/>
+        </methods>
+      </class> <!-- com.manoj.fintech.tests.CustomerSupportTest -->
+    </classes>
+  </test> <!-- Test(failed) -->
+</suite> <!-- Failed suite [Suite] -->
